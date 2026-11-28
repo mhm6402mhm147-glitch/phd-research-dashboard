@@ -18,6 +18,13 @@ from sample_deadlines import REVISION, upgrade_sample_deadlines
 
 
 STATUSES = ("To Read", "Reading", "Read", "Cited")
+# Saved display theme. Mode is "light", "dark" or "system"; accent is one of
+# ACCENT_NAMES below. Both are stored as plain top-level keys in workspace.json,
+# next to "language", so old workspaces without them keep the original look.
+THEME_MODES = ("light", "dark", "system")
+ACCENT_NAMES = ("Purple", "Teal", "Blue", "Green", "Rose", "Sunset")
+DEFAULT_THEME_MODE = "light"
+DEFAULT_THEME_ACCENT = "Purple"
 THEMES = ("Diagnosis", "Imaging", "Clinical Prediction", "Ethics & Bias", "Deployment")
 GAP_STATUSES = ("Open", "Investigating", "Addressed")
 
@@ -232,6 +239,30 @@ class WorkspaceStore:
             current["language"] = language
             self._write(current)
             self.data = current
+
+    def set_theme(self, mode: str | None = None, accent: str | None = None) -> None:
+        """Save the display theme mode and/or accent colour in workspace.json."""
+        with self.lock:
+            current = self._read()
+            if mode is not None:
+                if mode not in THEME_MODES:
+                    raise ValueError("Unknown theme mode.")
+                current["theme_mode"] = mode
+            if accent is not None:
+                if accent not in ACCENT_NAMES:
+                    raise ValueError("Unknown accent colour.")
+                current["theme_accent"] = accent
+            self._write(current)
+            self.data = current
+
+    def theme(self) -> tuple[str, str]:
+        """Return the saved (mode, accent), falling back to the original look."""
+        mode = self.data.get("theme_mode")
+        accent = self.data.get("theme_accent")
+        return (
+            mode if isinstance(mode, str) and mode in THEME_MODES else DEFAULT_THEME_MODE,
+            accent if isinstance(accent, str) and accent in ACCENT_NAMES else DEFAULT_THEME_ACCENT,
+        )
 
     def delete(self, collection: str, record_id: str) -> None:
         with self.lock:
