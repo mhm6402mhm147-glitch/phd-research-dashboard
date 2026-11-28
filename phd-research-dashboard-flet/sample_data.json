@@ -1,0 +1,335 @@
+{
+  "papers": [
+    {
+      "id": "paper-0-0",
+      "author": "Chen et al.",
+      "year": 2024,
+      "title": "Early detection of sepsis with machine learning",
+      "journal": "Journal of Clinical AI",
+      "theme": "Diagnosis",
+      "method": "Gradient boosting",
+      "finding": "Vitals improved early classification in a retrospective cohort.",
+      "relevance": "Compare clinical input variables.",
+      "status": "Cited"
+    },
+    {
+      "id": "paper-0-1",
+      "author": "Reed et al.",
+      "year": 2023,
+      "title": "Predicting diabetic retinopathy from primary-care records",
+      "journal": "Digital Diagnosis Review",
+      "theme": "Diagnosis",
+      "method": "Random forest",
+      "finding": "Adding lab measurements improved sensitivity.",
+      "relevance": "Compare low-cost screening inputs.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-0-2",
+      "author": "Nair et al.",
+      "year": 2025,
+      "title": "Machine learning for rare disease triage",
+      "journal": "Computational Medicine Review",
+      "theme": "Diagnosis",
+      "method": "Case-control study",
+      "finding": "Class imbalance affected diagnostic performance.",
+      "relevance": "Discuss rare outcome evaluation.",
+      "status": "Reading"
+    },
+    {
+      "id": "paper-0-3",
+      "author": "Hassan et al.",
+      "year": 2024,
+      "title": "Multimodal diagnostic support in emergency care",
+      "journal": "Emergency Informatics Review",
+      "theme": "Diagnosis",
+      "method": "Multimodal classifier",
+      "finding": "Combining structured and narrative inputs improved discrimination.",
+      "relevance": "Review multimodal feature design.",
+      "status": "To Read"
+    },
+    {
+      "id": "paper-1-0",
+      "author": "Patel et al.",
+      "year": 2025,
+      "title": "Deep learning for chest X-ray triage",
+      "journal": "Imaging Analytics Review",
+      "theme": "Imaging",
+      "method": "Convolutional network",
+      "finding": "Site-specific calibration improved classification.",
+      "relevance": "Compare imaging validation methods.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-1-1",
+      "author": "Flores et al.",
+      "year": 2023,
+      "title": "Cross-site MRI segmentation with transfer learning",
+      "journal": "Journal of Imaging Methods",
+      "theme": "Imaging",
+      "method": "Transfer learning",
+      "finding": "Fine-tuning improved performance on new scanners.",
+      "relevance": "Use for domain shift discussion.",
+      "status": "Cited"
+    },
+    {
+      "id": "paper-1-2",
+      "author": "Ahmed et al.",
+      "year": 2024,
+      "title": "Weakly supervised detection in digital pathology",
+      "journal": "Clinical Imaging Methods",
+      "theme": "Imaging",
+      "method": "Multiple-instance learning",
+      "finding": "Slide-level labels supported detection of larger lesions.",
+      "relevance": "Compare annotation strategies.",
+      "status": "Reading"
+    },
+    {
+      "id": "paper-1-3",
+      "author": "Park et al.",
+      "year": 2025,
+      "title": "Ultrasound classification across devices",
+      "journal": "Imaging Analytics Review",
+      "theme": "Imaging",
+      "method": "External validation",
+      "finding": "Performance varied across probe types.",
+      "relevance": "Review device-dependent generalizability.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-1-4",
+      "author": "Davis et al.",
+      "year": 2022,
+      "title": "Self-supervised learning for CT interpretation",
+      "journal": "Computational Imaging Review",
+      "theme": "Imaging",
+      "method": "Contrastive pretraining",
+      "finding": "Pretraining reduced demand for labeled scans.",
+      "relevance": "Compare data-efficient workflows.",
+      "status": "To Read"
+    },
+    {
+      "id": "paper-2-0",
+      "author": "Nguyen et al.",
+      "year": 2024,
+      "title": "Predicting hospital readmission from EHR data",
+      "journal": "Clinical Informatics Reports",
+      "theme": "Clinical Prediction",
+      "method": "Temporal validation",
+      "finding": "A chronological split produced lower estimates than random splits.",
+      "relevance": "Compare evaluation protocols.",
+      "status": "Cited"
+    },
+    {
+      "id": "paper-2-1",
+      "author": "Okafor et al.",
+      "year": 2024,
+      "title": "Short-term deterioration risk on general wards",
+      "journal": "Journal of Clinical AI",
+      "theme": "Clinical Prediction",
+      "method": "Survival analysis",
+      "finding": "Recent vital-sign changes contributed to risk estimates.",
+      "relevance": "Compare time-to-event approaches.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-2-2",
+      "author": "Rossi et al.",
+      "year": 2023,
+      "title": "Calibrating 30-day mortality risk models",
+      "journal": "Clinical Prediction Review",
+      "theme": "Clinical Prediction",
+      "method": "Calibration study",
+      "finding": "Local recalibration reduced probability error.",
+      "relevance": "Use for model calibration discussion.",
+      "status": "Reading"
+    },
+    {
+      "id": "paper-2-3",
+      "author": "Wong et al.",
+      "year": 2025,
+      "title": "Predicting medication-related adverse events",
+      "journal": "Digital Diagnosis Review",
+      "theme": "Clinical Prediction",
+      "method": "Sequence modeling",
+      "finding": "Independent validation showed lower precision.",
+      "relevance": "Examine predictive performance under shift.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-3-0",
+      "author": "Johnson et al.",
+      "year": 2023,
+      "title": "Auditing bias in clinical risk scores",
+      "journal": "Responsible Health AI Review",
+      "theme": "Ethics & Bias",
+      "method": "Subgroup audit",
+      "finding": "False-negative rates differed across subgroups.",
+      "relevance": "Compare fairness metrics.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-3-1",
+      "author": "Khan et al.",
+      "year": 2025,
+      "title": "Consent and transparency in hospital AI",
+      "journal": "Responsible Health AI Review",
+      "theme": "Ethics & Bias",
+      "method": "Qualitative interviews",
+      "finding": "Participants requested clearer explanations of model use.",
+      "relevance": "Ground the ethics discussion.",
+      "status": "Reading"
+    },
+    {
+      "id": "paper-3-2",
+      "author": "Lewis et al.",
+      "year": 2024,
+      "title": "Missing data and fairness in clinical ML",
+      "journal": "Health Data Methods",
+      "theme": "Ethics & Bias",
+      "method": "Sensitivity analysis",
+      "finding": "Missingness patterns changed subgroup estimates.",
+      "relevance": "Inform the gap on subgroup calibration.",
+      "status": "To Read"
+    },
+    {
+      "id": "paper-4-0",
+      "author": "Martinez et al.",
+      "year": 2025,
+      "title": "Silent deployment of an inpatient warning model",
+      "journal": "Applied Health AI Reports",
+      "theme": "Deployment",
+      "method": "Prospective silent trial",
+      "finding": "Alarm burden varied between wards.",
+      "relevance": "Compare silent deployment methods.",
+      "status": "Cited"
+    },
+    {
+      "id": "paper-4-1",
+      "author": "Ibrahim et al.",
+      "year": 2023,
+      "title": "Monitoring data drift after hospital AI rollout",
+      "journal": "Clinical Informatics Reports",
+      "theme": "Deployment",
+      "method": "Longitudinal monitoring",
+      "finding": "Changes in coding patterns triggered drift alerts.",
+      "relevance": "Discuss post-launch monitoring.",
+      "status": "Read"
+    },
+    {
+      "id": "paper-4-2",
+      "author": "Shah et al.",
+      "year": 2024,
+      "title": "Clinician responses to model-generated alerts",
+      "journal": "Applied Health AI Reports",
+      "theme": "Deployment",
+      "method": "Workflow observation",
+      "finding": "Alert timing influenced response rates.",
+      "relevance": "Use for workflow integration discussion.",
+      "status": "Reading"
+    },
+    {
+      "id": "paper-4-3",
+      "author": "Morgan et al.",
+      "year": 2025,
+      "title": "Estimating operational costs of clinical AI",
+      "journal": "Healthcare Systems Review",
+      "theme": "Deployment",
+      "method": "Cost analysis",
+      "finding": "Ongoing integration dominated implementation costs.",
+      "relevance": "Compare deployment resource demands.",
+      "status": "To Read"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "target": 3000,
+      "actual": 2100
+    },
+    {
+      "id": "lit",
+      "title": "Literature Review",
+      "target": 8000,
+      "actual": 5400
+    },
+    {
+      "id": "method",
+      "title": "Methodology",
+      "target": 5000,
+      "actual": 1800
+    },
+    {
+      "id": "results",
+      "title": "Results",
+      "target": 6000,
+      "actual": 900
+    },
+    {
+      "id": "discussion",
+      "title": "Discussion",
+      "target": 5000,
+      "actual": 0
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "target": 2500,
+      "actual": 0
+    }
+  ],
+  "gaps": [
+    {
+      "id": "gap-1",
+      "title": "Validation across hospitals",
+      "theme": "Imaging",
+      "evidence": "Several sample studies report variation across scanners or sites.",
+      "opportunity": "Compare independent-site results and document any recalibration.",
+      "status": "Investigating"
+    },
+    {
+      "id": "gap-2",
+      "title": "Subgroup calibration after launch",
+      "theme": "Ethics & Bias",
+      "evidence": "Subgroup differences are documented in predeployment evaluation.",
+      "opportunity": "Track calibration across patient groups after rollout.",
+      "status": "Open"
+    }
+  ],
+  "deadlines": [
+    {
+      "id": "due-1",
+      "title": "Literature review draft",
+      "done": false,
+      "date": "2027-03-15"
+    },
+    {
+      "id": "due-2",
+      "title": "Methodology outline",
+      "done": false,
+      "date": "2027-05-01"
+    },
+    {
+      "id": "due-3",
+      "title": "Supervisory progress review",
+      "done": false,
+      "date": "2027-09-30"
+    },
+    {
+      "id": "due-4",
+      "title": "Final thesis submission",
+      "done": false,
+      "date": "2027-12-15"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meeting-1",
+      "supervisor": "Sample supervisor",
+      "notes": "Discussed scope and external validation criteria.",
+      "actions": "Group evidence by theme and flag studies with independent validation.",
+      "day_offset": -4
+    }
+  ]
+}
