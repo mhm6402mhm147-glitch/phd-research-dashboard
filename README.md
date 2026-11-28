@@ -1,6 +1,6 @@
 # PhD Research Dashboard
 
-A complete software version of the PhD / Research Literature-Review + Thesis Dashboard — built locally, not published anywhere and not pushed to GitHub (the GitHub repo is still blocked pending the Muse GitHub App installation).
+A complete software version of the PhD / Research Literature-Review + Thesis Dashboard.
 
 It helps PhD and masters students keep track of the papers they read, synthesise them by theme, spot gaps in the literature, track thesis chapters by word count, log supervisor meetings, and hit deadlines.
 
