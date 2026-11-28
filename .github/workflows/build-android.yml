@@ -1,0 +1,47 @@
+name: Build Research Dashboard Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "phd-research-dashboard-flet/**"
+      - ".github/workflows/build-android.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    defaults:
+      run:
+        working-directory: phd-research-dashboard-flet
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            phd-research-dashboard-flet/requirements.txt
+            phd-research-dashboard-flet/pyproject.toml
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install Flet CLI
+        run: python -m pip install "flet-cli==1.1.4"
+      - name: Compile Flet source
+        run: python -m compileall -q main.py workspace.py sample_deadlines.py locale_text.py
+      - name: Build APK
+        run: flet build apk . --yes --build-number "$GITHUB_RUN_NUMBER"
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: phd-research-dashboard-android
+          path: phd-research-dashboard-flet/build/apk/**/*.apk
+          if-no-files-found: error

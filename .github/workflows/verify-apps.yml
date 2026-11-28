@@ -1,0 +1,54 @@
+name: Verify Research Dashboard
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "phd-research-dashboard/**"
+      - "phd-research-dashboard-flet/**"
+      - ".github/workflows/verify-apps.yml"
+  push:
+    branches: [main]
+    paths:
+      - "phd-research-dashboard/**"
+      - "phd-research-dashboard-flet/**"
+      - ".github/workflows/verify-apps.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  react:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: phd-research-dashboard
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: phd-research-dashboard/package-lock.json
+      - run: npm ci
+      - run: npm run build
+
+  flet:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: phd-research-dashboard-flet
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: phd-research-dashboard-flet/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -m compileall -q main.py workspace.py sample_deadlines.py locale_text.py
+      - run: python -c "import main"
